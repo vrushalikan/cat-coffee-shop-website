@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Purrfect Brew Café</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background-color: #fff7f0;
+            color: #4b2e2e;
+        }
+
+        header {
+            background-color: #6f4e37;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        nav {
+            background-color: #8b5e3c;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(#ffe6d5, #fff7f0);
+        }
+
+        .hero h2 {
+            font-size: 2rem;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+        }
+
+        .section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .menu-item {
+            background-color: #fff;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .menu-item h3 {
+            margin-top: 0;
+        }
+
+        .cats {
+            text-align: center;
+        }
+
+        .cat-card {
+            display: inline-block;
+            background-color: #fff;
+            margin: 10px;
+            padding: 20px;
+            border-radius: 12px;
+            width: 200px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background-color: #6f4e37;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .paw {
+            font-size: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🐾 Purrfect Brew Café</h1>
+    <p>Where Coffee Meets Cat Cuddles</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#cats">Our Cats</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Welcome to the Coziest Cat Café in Town ☕🐱</h2>
+    <p>Enjoy artisan coffee, homemade treats, and the company of adorable rescue cats.</p>
+</section>
+
+<section class="section" id="about">
+    <h2>About Us</h2>
+    <p>
+        Purrfect Brew Café is a cat-themed coffee shop designed for comfort, calm, and cuteness.
+        All our cats are rescued and available for adoption. Sip, relax, and maybe meet your new best friend!
+    </p>
+</section>
+
+<section class="section" id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu">
+        <div class="menu-item">
+            <h3>☕ Cat-puccino</h3>
+            <p>Classic cappuccino with creamy foam</p>
+            <strong>₹180</strong>
+        </div>
+        <div class="menu-item">
+            <h3>🐾 Meowcha Latte</h3>
+            <p>Rich chocolate & espresso blend</p>
+            <strong>₹200</strong>
+        </div>
+        <div class="menu-item">
+            <h3>🍰 Whisker Cheesecake</h3>
+            <p>Soft, creamy, homemade cheesecake</p>
+            <strong>₹220</strong>
+        </div>
+        <div class="menu-item">
+            <h3>🥐 Kitty Croissant</h3>
+            <p>Buttery croissant, freshly baked</p>
+            <strong>₹120</strong>
+        </div>
+    </div>
+</section>
+
+<section class="section cats" id="cats">
+    <h2>Meet Our Cats</h2>
+
+    <div class="cat-card">
+        <h3>🐱 Luna</h3>
+        <p>Playful • Loves naps</p>
+    </div>
+
+    <div class="cat-card">
+        <h3>🐱 Milo</h3>
+        <p>Curious • Coffee table inspector</p>
+    </div>
+
+    <div class="cat-card">
+        <h3>🐱 Bella</h3>
+        <p>Calm • Lap expert</p>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p>
+        📍 Pune, India<br>
+        📞 +91 98765 43210<br>
+        📧 hello@purrfectbrew.com
+    </p>
+</section>
+
+<footer>
+    <p class="paw">🐾</p>
+    <p>© 2026 Purrfect Brew Café | Made with ☕ & 🐱</p>
+</footer>
+
+</body>
+</html>
